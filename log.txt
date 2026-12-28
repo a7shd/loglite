@@ -1,3 +1,5 @@
 INFO boot complete
 WARN cache cold
 ERROR disk full
+INFO boot incomplete
+INFO check boot
